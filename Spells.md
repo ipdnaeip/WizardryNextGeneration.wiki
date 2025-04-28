@@ -22,7 +22,7 @@ This page is a list of all the spells currently in Wizardry Next Generation, alo
 
 | #   | Icon | Name                       | Tier       | Element    | Type       | Mana      | Continuous? | Wizards? | Dispensers? |
 |-----|------|----------------------------|------------|------------|------------|-----------|-------------|----------|-------------|
-| 1 | ![](https://github.com/ipdnaeip/WizardryNextGeneration/tree/main/src/main/resources/assets/wizardrynextgeneration/textures/spells/preparation.png) | Preparation | Novice | None | Alteration | 10 | No | Yes | Yes|
+| 1 | ![](https://github.com/ipdnaeip/WizardryNextGeneration/tree/main/src/main/resources/assets/wizardrynextgeneration/textures/spells/preparation.png) | [[Preparation]] | Novice | None | Alteration | 10 | No | Yes | Yes|
 | 2 | ![](https://github.com/ipdnaeip/WizardryNextGeneration/tree/main/src/main/resources/assets/wizardrynextgeneration/textures/spells/tan_flesh.png) | Tan Flesh | Novice | Fire | Alteration | 20 | No | Yes | No|
 | 3 | ![](https://github.com/ipdnaeip/WizardryNextGeneration/tree/main/src/main/resources/assets/wizardrynextgeneration/textures/spells/flesh_feed.png) | Flesh Feed | Novice | Necromancy | Attack | 10 | No | Yes | No|
 | 4 | ![](https://github.com/ipdnaeip/WizardryNextGeneration/tree/main/src/main/resources/assets/wizardrynextgeneration/textures/spells/haste.png) | Haste | Novice | Earth | Buff | 20 | No | Yes | Yes|
