@@ -1,0 +1,1 @@
+[Artefacts](https://github.com/ipdnaeip/WizardryNextGeneration/wiki/Artefacts)
